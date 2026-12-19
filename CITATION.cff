@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "Please cite the archived demo."
+title: "SurveilFlow Demo: Sparse Newton steps for coupled mechanics and signalling"
+authors:
+  - family-names: Socodato
+    given-names: Renato
+version: 0.1.0
+date-released: 2026-12-19
+license: Apache-2.0
+doi: 10.5281/zenodo.25418789
+repository-code: "https://github.com/renatosocodato/surveilflow-demo"

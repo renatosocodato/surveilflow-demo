@@ -1,0 +1,51 @@
+{
+  "sites": 64,
+  "dt": 1.0,
+  "unknowns": 128,
+  "nonzeros": 512,
+  "tolerance": 1e-10,
+  "max_error": 2.220446049250313e-16,
+  "trace": [
+    {
+      "step": 0,
+      "residual": 66.69911878987607,
+      "rejected": 3,
+      "alpha": 0.125
+    },
+    {
+      "step": 1,
+      "residual": 39.6728310097614,
+      "rejected": 1,
+      "alpha": 0.5
+    },
+    {
+      "step": 2,
+      "residual": 12.37349479631942,
+      "rejected": 0,
+      "alpha": 1.0
+    },
+    {
+      "step": 3,
+      "residual": 1.118197433152755,
+      "rejected": 0,
+      "alpha": 1.0
+    },
+    {
+      "step": 4,
+      "residual": 0.0070054693118455835,
+      "rejected": 0,
+      "alpha": 1.0
+    },
+    {
+      "step": 5,
+      "residual": 2.8967390383951076e-07,
+      "rejected": 0,
+      "alpha": 1.0
+    },
+    {
+      "step": 6,
+      "residual": 2.3669957488720728e-14,
+      "rejected": 0
+    }
+  ]
+}
